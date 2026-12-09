@@ -1,0 +1,14 @@
+{
+  "name": "@justeat/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": "*",
+    "@supabase/supabase-js": "^2.45.0",
+    "react": "*",
+    "react-native": "*"
+  }
+}

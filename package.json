@@ -1,0 +1,13 @@
+{
+  "name": "just-eat-18",
+  "private": true,
+  "workspaces": ["shared", "customer-app", "restaurant-app", "delivery-app"],
+  "scripts": {
+    "customer": "npm run start -w customer-app",
+    "restaurant": "npm run start -w restaurant-app",
+    "delivery": "npm run start -w delivery-app",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:push": "supabase db push",
+    "db:types": "supabase gen types typescript --linked > shared/types/database.generated.ts"
+  }
+}

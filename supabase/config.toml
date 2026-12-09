@@ -1,0 +1,8 @@
+project_id = "just-eat-18"
+
+[db]
+major_version = 15
+
+[auth]
+enable_signup = true
+# Turn on "Confirm email" in the Supabase dashboard for production.
